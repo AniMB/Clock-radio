@@ -4,7 +4,7 @@
 
 University of Victoria · ECE 299 Engineering Design Project
 
-I worked on a clock radio that could be controlled both through a physical button and a browser connected directly to the device over Wi-Fi. The project brought together electronics, embedded software and mechanical design, from schematic capture and PCB layout to the integration of the final prototype.
+We worked on a clock radio that could be controlled both through a physical button and a browser connected directly to the device over Wi-Fi. The project brought together electronics, embedded software and mechanical design, from schematic capture and PCB layout to the integration of the final prototype.
 
 [Demo](#see-it-in-action) · [Hardware](#custom-pcb) · [My contributions](#my-contributions) · [Project files](#explore-the-project)
 
@@ -17,7 +17,7 @@ The radio combines an OLED clock, configurable alarms and snooze, FM radio prese
 
 ## Custom PCB
 
-I designed the schematics and PCB layout in KiCad, integrating a Raspberry Pi Pico W, FM tuner, display interfaces, stereo audio amplifiers and power distribution onto a **100 × 100 mm, two-layer board**.
+We designed the schematics and PCB layout in KiCad, integrating a Raspberry Pi Pico W, FM tuner, display interfaces, stereo audio amplifiers and power distribution onto a **100 × 100 mm, two-layer board**.
 
 | Top-side PCB | Bottom-side PCB |
 | :---: | :---: |
@@ -47,14 +47,13 @@ The layout includes dedicated test points for debugging, mounting provisions for
 
 The Pico W hosts its own Wi-Fi access point and web server. A user can connect from a phone or computer to adjust the clock, alarm, radio presets and volume. The MicroPython firmware handles the physical controls and connected peripherals alongside the browser interface.
 
-## My contributions
+##  contributions
 
 - **Electrical design:** Schematic capture, component integration and two-layer PCB layout in KiCad, including the FM receiver, analogue audio circuitry and debugging provisions.
 - **Embedded firmware:** Modular MicroPython code for peripheral communication, clock and alarm logic, interrupt-driven button handling and concurrent web-server operation.
 - **System integration:** Interfacing the OLED display and FM receiver with the Pico W, integrating the browser controls with embedded state, and supporting prototype bring-up.
-- **Mechanical collaboration:** Worked with the teammate responsible for the SolidWorks enclosure to coordinate PCB mounting, component placement and hardware fit.
+- **Mechanical collaboration:** Worked on SolidWorks enclosure to coordinate PCB mounting, component placement and hardware fit.
 
-This was a team project; the enclosure design was my teammate's contribution, not my own.
 
 ## Technology
 
