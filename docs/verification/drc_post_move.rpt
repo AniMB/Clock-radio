@@ -1,0 +1,222 @@
+** Drc report for pcb_schematics.kicad_pcb **
+** Created on 2026-12-13T23:07:05-0700 **
+
+** Found 63 DRC violations **
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(121.0000 mm, 77.0000 mm): Footprint C11
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(144.0000 mm, 65.0000 mm): Footprint C10
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(169.0000 mm, 65.0000 mm): Footprint C1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(166.0000 mm, 51.0000 mm): Footprint R_Pullup7
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(140.0000 mm, 57.2600 mm): Footprint R6
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(170.0000 mm, 122.0000 mm): Footprint TP2
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(161.0000 mm, 54.0000 mm): Footprint TP18
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(179.0000 mm, 73.0000 mm): Footprint C14
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(117.0000 mm, 50.0000 mm): Footprint R_Pullup5
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(123.0000 mm, 45.7600 mm): Footprint J5
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(121.0000 mm, 65.0000 mm): Footprint R8
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(162.0000 mm, 119.0000 mm): Footprint R_Pullup3
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(146.0000 mm, 51.0000 mm): Footprint TP19
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(182.0000 mm, 48.2600 mm): Footprint TP14
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(129.0000 mm, 51.0000 mm): Footprint TP16
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(156.5252 mm, 49.0000 mm): Footprint R5
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(188.0000 mm, 124.0000 mm): Footprint TP3
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(193.0000 mm, 106.0000 mm): Footprint R3
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(176.5000 mm, 45.2600 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(105.2500 mm, 108.0000 mm): Footprint C13
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(182.0000 mm, 53.0000 mm): Footprint R_Pullup6
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(160.0000 mm, 57.0000 mm): Footprint C9
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(149.0000 mm, 45.2600 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(163.0000 mm, 49.0000 mm): Footprint TP15
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(113.0000 mm, 47.0000 mm): Footprint TP17
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(125.0000 mm, 50.0000 mm): Footprint R_Pullup4
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(184.0000 mm, 110.0000 mm): Footprint SW1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(169.0000 mm, 49.0000 mm): Footprint R9
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(129.0000 mm, 69.0000 mm): Footprint C2
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(153.0000 mm, 51.0000 mm): Footprint R_Pullup1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(177.0000 mm, 60.0000 mm): Footprint R10
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(137.0000 mm, 55.0000 mm): Footprint R_Pullup2
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(171.0000 mm, 137.0000 mm): Footprint TP1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(192.0000 mm, 83.0800 mm): Footprint R4
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(129.0000 mm, 55.0000 mm): Footprint R7
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(121.1600 mm, 140.2600 mm): Footprint R2
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(123.0000 mm, 85.2600 mm): Footprint RV2
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(186.0000 mm, 71.0000 mm): Footprint TP12
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(110.0000 mm, 133.0000 mm): Footprint C6
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(166.0000 mm, 121.2600 mm): Footprint TP4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'LM386N_4'.
+    Local override; warning
+    @(116.0000 mm, 118.2600 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(178.0000 mm, 106.2600 mm): Footprint TP5
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(100.0000 mm, 95.0000 mm): Footprint C3
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(188.0000 mm, 116.0000 mm): Footprint TP13
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(103.0000 mm, 86.5000 mm): Footprint C12
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(118.0000 mm, 90.2600 mm): Footprint TP6
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(105.0000 mm, 100.0000 mm): Footprint TP9
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(108.0000 mm, 79.2600 mm): Footprint C4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'LM386N_4'.
+    Local override; warning
+    @(110.9700 mm, 70.8100 mm): Footprint U4
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(126.0000 mm, 118.2600 mm): Footprint TP7
+[lib_footprint_mismatch]: Footprint 'C_Axial_L3.8mm_D2.6mm_P7.50mm_Horizontal' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(113.2500 mm, 136.2600 mm): Footprint C5
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(184.0000 mm, 106.2600 mm): Footprint TP10
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(119.0000 mm, 82.0000 mm): Footprint C16
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(109.0000 mm, 89.2600 mm): Footprint R1
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x05_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(190.0000 mm, 88.0000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(116.0000 mm, 128.2600 mm): Footprint TP8
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; warning
+    @(100.0000 mm, 127.0000 mm): Footprint LS1
+[lib_footprint_mismatch]: Footprint 'CP_Radial_D6.3mm_P2.50mm' does not match copy in library 'Capacitor_THT'.
+    Local override; warning
+    @(126.0000 mm, 128.2600 mm): Footprint C15
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(179.0000 mm, 110.0000 mm): Footprint Rpullup1
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x03_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'.
+    Local override; warning
+    @(132.0000 mm, 118.2600 mm): Footprint RV1
+[lib_footprint_mismatch]: Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'.
+    Local override; warning
+    @(169.0000 mm, 115.2600 mm): Footprint Rpullup2
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; warning
+    @(100.0000 mm, 64.0000 mm): Footprint LS2
+[lib_footprint_mismatch]: Footprint 'TestPoint_Keystone_5000-5004_Miniature' does not match copy in library 'TestPoint'.
+    Local override; warning
+    @(186.0000 mm, 84.0000 mm): Footprint TP11
+
+** Found 0 unconnected pads **
+
+** Found 8 Footprint errors **
+[footprint_symbol_mismatch]: Value (R3) doesn't match symbol value (10 k).
+    Local override; warning
+    @(193.0000 mm, 106.0000 mm): Footprint R3
+[footprint_symbol_mismatch]: Value (R4) doesn't match symbol value (10 k).
+    Local override; warning
+    @(192.0000 mm, 83.0800 mm): Footprint R4
+[footprint_symbol_mismatch]: Value (R5) doesn't match symbol value (10Ω).
+    Local override; warning
+    @(156.5252 mm, 49.0000 mm): Footprint R5
+[footprint_symbol_mismatch]: Value (R6) doesn't match symbol value (10Ω).
+    Local override; warning
+    @(140.0000 mm, 57.2600 mm): Footprint R6
+[footprint_symbol_mismatch]: Value (R9) doesn't match symbol value (10Ω).
+    Local override; warning
+    @(169.0000 mm, 49.0000 mm): Footprint R9
+[footprint_symbol_mismatch]: Value (R10) doesn't match symbol value (10Ω).
+    Local override; warning
+    @(177.0000 mm, 60.0000 mm): Footprint R10
+[missing_footprint]: Missing footprint U5 (RPi_Pico_TH)
+    Local override; warning
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(139.2200 mm, 93.4200 mm): Footprint U1
+
+** End of Report **

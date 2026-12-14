@@ -172,3 +172,20 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Local firmware secrets (copy firmware/config/secrets.example.py -> secrets.py)
+firmware/config/secrets.py
+
+# KiCad transient lock, autosave, backup, and local session files
+~*.lck
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_prl
+fp-info-cache
+*-backups/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+

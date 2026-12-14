@@ -1,0 +1,221 @@
+ERC report (2026-12-13T23:07:01-0700, Encoding UTF8)
+
+***** Sheet /
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(20.32 mm, 40.64 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(20.32 mm, 43.18 mm): Horizontal Wire, length 7.62 mm
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(40.64 mm, 26.67 mm): Symbol #PWR04 [+5V]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(20.32 mm, 45.72 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(20.32 mm, 48.26 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(50.80 mm, 22.86 mm): Vertical Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(19.05 mm, 53.34 mm): Horizontal Wire, length 8.89 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(20.32 mm, 55.88 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(20.32 mm, 58.42 mm): Horizontal Wire, length 7.62 mm
+[duplicate_pins]: Symbol 'RPi_Pico_TH' has multiple pins with the same pin number
+    ; error
+    @(45.72 mm, 59.69 mm): Symbol U5 [RPi_Pico_TH]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(22.86 mm, 76.20 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(22.86 mm, 78.74 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(63.50 mm, 53.34 mm): Horizontal Wire, length 11.43 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(63.50 mm, 55.88 mm): Horizontal Wire, length 11.43 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(63.50 mm, 58.42 mm): Horizontal Wire, length 11.43 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(96.52 mm, 31.75 mm): Horizontal Wire, length 20.32 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(96.52 mm, 34.29 mm): Horizontal Wire, length 20.32 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(96.52 mm, 36.83 mm): Horizontal Wire, length 20.32 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(63.50 mm, 66.04 mm): Horizontal Wire, length 16.51 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(96.52 mm, 39.37 mm): Horizontal Wire, length 20.32 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(96.52 mm, 41.91 mm): Horizontal Wire, length 20.32 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(63.50 mm, 68.58 mm): Horizontal Wire, length 16.51 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(54.61 mm, 92.71 mm): Symbol #PWR01 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(71.12 mm, 86.36 mm): Vertical Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(52.07 mm, 113.03 mm): Vertical Wire, length 8.89 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(64.77 mm, 101.60 mm): Symbol #PWR030 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(29.21 mm, 125.73 mm): Symbol #PWR028 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(128.27 mm, 16.51 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(21.59 mm, 128.27 mm): Horizontal Wire, length 7.62 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(128.27 mm, 54.61 mm): Symbol #PWR013 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(97.79 mm, 100.33 mm): Horizontal Wire, length 2.54 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(64.77 mm, 120.65 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(109.22 mm, 95.25 mm): Horizontal Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(43.18 mm, 140.97 mm): Vertical Wire, length 5.08 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(63.50 mm, 146.05 mm): Symbol #PWR09 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(69.85 mm, 154.94 mm): Vertical Wire, length 8.89 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(82.55 mm, 143.51 mm): Symbol #PWR023 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(46.99 mm, 167.64 mm): Symbol #PWR020 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(39.37 mm, 170.18 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(182.88 mm, 20.32 mm): Horizontal Wire, length 8.89 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(82.55 mm, 162.56 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(175.26 mm, 78.74 mm): Horizontal Wire, length 12.70 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(129.54 mm, 154.94 mm): Vertical Wire, length 8.89 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(99.06 mm, 170.18 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(60.96 mm, 182.88 mm): Vertical Wire, length 5.08 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(106.68 mm, 167.64 mm): Symbol #PWR010 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(162.56 mm, 119.38 mm): Symbol #PWR02 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(142.24 mm, 143.51 mm): Symbol #PWR019 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(81.28 mm, 187.96 mm): Symbol #PWR022 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(201.93 mm, 35.56 mm): Symbol #PWR06 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(175.26 mm, 110.49 mm): Horizontal Wire, length 1.27 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(213.36 mm, 41.91 mm): Symbol #PWR07 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(219.71 mm, 13.97 mm): Symbol #PWR014 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(219.71 mm, 21.59 mm): Symbol #PWR024 [+5V]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(142.24 mm, 162.56 mm): Vertical Wire, length 6.35 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(200.66 mm, 93.98 mm): Symbol #PWR05 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(120.65 mm, 182.88 mm): Vertical Wire, length 5.08 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(160.02 mm, 158.75 mm): Horizontal Wire, length 7.62 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(217.17 mm, 69.85 mm): Symbol #PWR017 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(217.17 mm, 78.74 mm): Symbol #PWR025 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(140.97 mm, 187.96 mm): Symbol #PWR018 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(214.63 mm, 100.33 mm): Symbol #PWR08 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(234.95 mm, 57.15 mm): Symbol #PWR012 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(190.50 mm, 158.75 mm): Symbol #PWR021 [GND]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(215.90 mm, 140.97 mm): Horizontal Wire, length 17.78 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(215.90 mm, 143.51 mm): Horizontal Wire, length 17.78 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(215.90 mm, 146.05 mm): Horizontal Wire, length 17.78 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(215.90 mm, 148.59 mm): Horizontal Wire, length 17.78 mm
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(233.68 mm, 119.38 mm): Symbol #PWR011 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(261.62 mm, 40.64 mm): Symbol #PWR015 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(260.35 mm, 97.79 mm): Symbol #PWR016 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(265.43 mm, 137.16 mm): Symbol #PWR03 [GND]
+
+ ** ERC messages: 72  Errors 1  Warnings 71
