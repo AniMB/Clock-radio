@@ -1,166 +1,83 @@
-# ⏰ Clock Radio – MicroPython Smart Clock System
+# Smart Clock Radio
 
-**`mi69.py`** is the main script of an embedded, Wi-Fi-enabled FM radio and smart clock interface built on **MicroPython**. It combines a **real-time clock**, **OLED UI**, **FM tuner**, and **web connectivity** into a single-threaded yet responsive application, suitable for microcontrollers like the Raspberry Pi Pico W.
+**A custom PCB, embedded firmware and a wireless control interface — brought together in a single working prototype.**
 
----
+University of Victoria · ECE 299 Engineering Design Project
 
-## 🚦 Architecture Overview
+I worked on a clock radio that could be controlled both through a physical button and a browser connected directly to the device over Wi-Fi. The project brought together electronics, embedded software and mechanical design, from schematic capture and PCB layout to the integration of the final prototype.
 
-```
-             ┌────────────┐
-             │   Button   │◄────────────┐
-             └────┬───────┘             │
-                  ▼                     │
-             ┌─────────────┐     Debounce, Hold Detection
-             │    Main     │─────────────┘
-             │   (mi69.py) │
-             └────┬────────┘
-        ┌─────────┴─────────┐
-        ▼                   ▼
-┌────────────┐       ┌────────────┐
-│  Display   │       │   Radio    │
-│ (OLED + UI)│       │  (FM chip) │
-└────┬───────┘       └────┬───────┘
-     ▼                    ▼
- ┌──────────┐      ┌────────────┐
- │ Web Time │      │ Web Server │◄──── Access via browser
- └──────────┘      └────────────┘
-```
+[Demo](#see-it-in-action) · [Hardware](#custom-pcb) · [My contributions](#my-contributions) · [Project files](#explore-the-project)
 
----
+## See it in action
 
-## 🧠 Code Modules
+<p align="center">
+  <a href="docs/verification/testing-video.mp4"><img src="images/demo-preview.gif" width="640" alt="Recorded demonstration of the clock radio browser controls and physical prototype"></a>
+</p>
 
-### `mi69.py` – Main Control Loop
+<p align="center"><em>Actual prototype demonstration (11-second looping preview).</em><br>
+<a href="docs/verification/testing-video.mp4"><strong>Watch the full 43-second demonstration</strong></a></p>
 
-- Initializes components (RTC, FM radio, OLED, Button, Web).
-- Sets up **interrupt-safe button handling** (short vs. long press).
-- Periodically updates:
-  - Display (clock, station, volume)
-  - State file (`web_data.json`)
-- Starts the **HTTP server in a separate thread**.
+The radio combines an OLED clock, configurable alarms and snooze, FM radio presets, stereo audio and a local web interface for adjusting settings. No cloud service is required for local control.
 
-#### Core Mechanics
+## Custom PCB
 
-- `oled_dirty`, `json_dirty` flags minimize redundant writes
-- `utime.ticks_ms()` is used to throttle updates
-- JSON I/O and OLED are **locked via a thread-safe `_lock`**
-- Long press (>3 sec) and debounce logic built-in
+I designed the schematics and PCB layout in KiCad, integrating a Raspberry Pi Pico W, FM tuner, display interfaces, stereo audio amplifiers and power distribution onto a **100 × 100 mm, two-layer board**.
 
----
+| Top-side PCB | Bottom-side PCB |
+| :---: | :---: |
+| <img src="images/pcb_top_render.png" width="460" alt="KiCad top-side PCB render"> | <img src="images/pcb_bottom_render.png" width="460" alt="KiCad bottom-side PCB render"> |
 
-### `libraries/display.py` – OLED Drawing
+<p align="center"><em>KiCad renders of the custom board.</em></p>
 
-Encapsulates all drawing on the OLED display using `framebuf`:
+The layout includes dedicated test points for debugging, mounting provisions for the enclosure, and both headphone and speaker audio paths.
 
-- `display_clock_time(rtc.datetime())`
-- `display_radio_freq(101.9)`
-- `display_volume(5)`
+[View the circuit schematic (PDF)](hardware/exports/clock_radio_rev3_schematic.pdf) · [Explore the KiCad files](hardware/clock_radio_rev3/) · [View the bill of materials](hardware/exports/clock_radio_rev3_bom.csv)
 
-Also handles font scaling, screen clearing, and line placement.
+<!-- PHOTO SLOT: Add your own photographs to images/assembled-pcb.jpg and images/final-prototype.jpg. Then uncomment the next section by removing its surrounding HTML comment markers. Do not publish placeholder or broken image links. -->
+<!--
+### From design to hardware
 
----
+| Assembled PCB | Final prototype |
+| :---: | :---: |
+| <img src="images/assembled-pcb.jpg" width="460" alt="Photograph of the assembled PCB"> | <img src="images/final-prototype.jpg" width="460" alt="Photograph of the clock radio in its enclosure"> |
+-->
 
-### `libraries/radio.py` – FM Radio Control
+## Wireless control interface
 
-Controls an FM tuner (likely via I2C/SPI). Key methods:
+<p align="center">
+  <img src="images/web-interface.png" width="760" alt="Clock radio web dashboard with clock, timezone, alarm, volume and FM radio controls">
+</p>
 
-- `set_freq(freq)`: set frequency (MHz)
-- `seek_up() / seek_down()`: scan for stations
-- `set_volume(level)`: 0–15 volume levels
+<p align="center"><em>Offline screenshot rendered from the project's actual HTML, CSS and JavaScript using its saved example settings.</em></p>
 
-Keeps state internally for restoring or syncing with UI/web.
+The Pico W hosts its own Wi-Fi access point and web server. A user can connect from a phone or computer to adjust the clock, alarm, radio presets and volume. The MicroPython firmware handles the physical controls and connected peripherals alongside the browser interface.
 
----
+## My contributions
 
-### `config/resources.py` – Global Shared State
+- **Electrical design:** Schematic capture, component integration and two-layer PCB layout in KiCad, including the FM receiver, analogue audio circuitry and debugging provisions.
+- **Embedded firmware:** Modular MicroPython code for peripheral communication, clock and alarm logic, interrupt-driven button handling and concurrent web-server operation.
+- **System integration:** Interfacing the OLED display and FM receiver with the Pico W, integrating the browser controls with embedded state, and supporting prototype bring-up.
+- **Mechanical collaboration:** Worked with the teammate responsible for the SolidWorks enclosure to coordinate PCB mounting, component placement and hardware fit.
 
-Contains:
+This was a team project; the enclosure design was my teammate's contribution, not my own.
 
-- Button pin definitions
-- Flags: `oled_dirty`, `json_dirty`, `btn_short_req`, etc.
-- Constants: debounce delay, hold time threshold
-- A global `_lock` used by both threads
+## Technology
 
-This is the “RAM” for the system shared across all modules.
+| Hardware | Software | Design & integration |
+| --- | --- | --- |
+| Raspberry Pi Pico W (RP2040) | MicroPython | KiCad |
+| RDA5807M FM tuner | HTML, CSS, JavaScript | SolidWorks (teammate) |
+| OLED display, dual LM386 amplifiers | Local HTTP/JSON interface | GPIO, I²C and SPI |
 
----
+## Explore the project
 
-### `web_connectivity/web.py` – HTTP Server
+| Resource | What you'll find |
+| --- | --- |
+| [Hardware](hardware/README.md) | KiCad design, schematics, PCB and manufacturing files |
+| [Firmware](firmware/README.md) | Source code, peripheral drivers and deployment instructions |
+| [Interfaces](docs/interfaces.md) | Pin assignments and hardware–software connections |
+| [Engineering review](docs/verification/review.md) | Verification findings, known limitations and next steps |
 
-A simple HTTP server that runs on a new thread:
+**Project status:** University engineering prototype. The eight existing host-side firmware tests pass; the engineering review documents outstanding firmware and PCB verification issues. Full on-device validation and a fresh KiCad ERC/DRC sign-off are still pending.
 
-- Serves a web interface (to be extended)
-- API routes:
-  - `GET /status`: Return JSON state
-  - `POST /set_time`, `POST /set_volume`, etc.
-- Reads/writes `web_data.json` using the shared `_lock`
-
-This lets users control and monitor the device remotely.
-
----
-
-### `web_data.json` – State File
-
-JSON-encoded structure for UI and web server to share state.
-
-```json
-{
-  "volume": 5,
-  "frequency": 101.9,
-  "time": "12:34:56",
-  "alarm_enabled": false
-}
-```
-
-Used for persistence and as a synchronization bridge.
-
----
-
-## 🧵 Concurrency & Thread Safety
-
-- Uses MicroPython’s `_thread` module for background web server
-- Ensures safety via `_lock` for:
-  - JSON file access
-  - OLED updates
-
-```python
-from _thread import start_new_thread
-start_new_thread(WebServer().start, ())
-```
-
----
-
-## 🔋 Efficiency Considerations
-
-- OLED and JSON updates are **rate-limited** using `ticks_ms()`
-- Button reads are **debounced**
-- Threads are **lightweight**, preventing blocking I/O
-- Display refreshes only on changes
-
----
-
-## 🚀 Future Extensions
-
-- 📆 Alarm scheduling + snooze logic
-- 🌐 NTP time sync
-- 📱 Better web UI with sliders & buttons
-- 📻 Station presets & memory
-- 🔌 BLE or MQTT integration
-
----
-
-## 📎 Developer Notes
-
-- Clear modularity: `main`, `display`, `radio`, `web`, `resources`
-- Code follows **embedded-safe design** (no dynamic memory abuse)
-- Minimal, fast and effective for real-time low-power devices
-
----
-
-## 🧠 Summary
-
-This project is a highly educational template for combining hardware control, UI, web connectivity, and concurrency in **MicroPython**. It’s a complete working system for embedded devices with many real-world use cases.
-
----
-
+[License](LICENSE)
