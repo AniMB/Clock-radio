@@ -11,7 +11,7 @@ I worked on a clock radio that could be controlled both through a physical butto
 ## See it in action
 
 <p>
-<a href="docs/verification/testing-video.mp4"><img src="images/demo-preview.gif" width="640" alt="Recorded demonstration of the clock radio browser controls and physical prototype"></a></p>
+<a href="docs/verification/testing-video.mp4"><strong>Watch the full 43-second demonstration</strong></a></p>
 
 The radio combines an OLED clock, configurable alarms and snooze, FM radio presets, stereo audio and a local web interface for adjusting settings. No cloud service is required for local control.
 
