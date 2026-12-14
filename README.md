@@ -32,7 +32,7 @@ The layout includes dedicated test points for debugging, mounting provisions for
 
 ### From design to hardware
 
-| Assembled PCB | Final prototype |
+| PCB during Assembly | Final prototype |
 | :---: | :---: |
 | <img src="images/assembled-pcb.jpg" width="460" alt="Photograph of the assembled PCB"> | <img src="images/final-prototype.jpg" width="460" alt="Photograph of the clock radio in its enclosure"> |
 
