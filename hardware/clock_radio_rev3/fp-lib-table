@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ECE")(type "KiCad")(uri "${KIPRJMOD}/../ECE Kicad Libraries/ECE.pretty")(options "")(descr "ECE 299 custom footprints"))
+)

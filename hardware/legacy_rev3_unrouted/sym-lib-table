@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ECE")(type "KiCad")(uri "${KIPRJMOD}/../ECE Kicad Libraries/ECE.kicad_sym")(options "")(descr "ECE 299 custom symbols"))
+)
